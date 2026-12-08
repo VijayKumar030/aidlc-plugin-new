@@ -1,0 +1,23 @@
+{
+  "name": "aidlc-plugin",
+  "displayName": "AI-DLC Plugin",
+  "version": "1.0.0",
+  "description": "Orchestration layer for AI-DLC: routes requests to the existing AI-DLC agents, stages, protocols, gates, sensors, state and audit in the aidlc-workflows repository without modifying or duplicating them. Supports full-workflow mode, explicit agent mode, and intent-based routing.",
+  "shortDescription": "AI-DLC orchestration, routing and agent discovery",
+  "author": {
+    "name": "VijayKumar030"
+  },
+  "homepage": "https://github.com/VijayKumar030/aidlc-plugin-new",
+  "repository": "https://github.com/VijayKumar030/aidlc-plugin-new",
+  "license": "MIT-0",
+  "keywords": [
+    "aidlc",
+    "ai-dlc",
+    "workflow",
+    "sdlc",
+    "orchestration",
+    "routing",
+    "agents"
+  ],
+  "skills": "./skills"
+}
